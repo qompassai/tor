@@ -3,3 +3,9 @@
 # Copyright (C) 2025 Qompass AI, All rights reserved
 
 /ghost/
+
+# SCIP index (generated on demand by `just scip`; never committed)
+index.scip
+.scip/
+bloch-last.json
+bloch-summary.md
